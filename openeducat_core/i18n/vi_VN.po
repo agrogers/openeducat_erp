@@ -1920,7 +1920,7 @@ msgstr "Khoa"
 #. module: openeducat_core
 #: model_terms:ir.ui.view,arch_db:openeducat_core.res_config_settings_view_form_core
 msgid ""
-"Faculties can create, edit,\n"
+"Faculty members can create, edit,\n"
 "                                                    and assign team or individual assignments during\n"
 "                                                    live sessions."
 msgstr ""

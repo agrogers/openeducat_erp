@@ -101,7 +101,7 @@ class OpFaculty(models.Model):
     @api.model
     def get_import_templates(self):
         return [{
-            'label': _('Import Template for Faculties'),
+            'label': _('Import Template for Faculty Members'),
             'template': '/openeducat_core/static/xls/op_faculty.xls'
         }]
 

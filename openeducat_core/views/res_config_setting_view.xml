@@ -854,7 +854,7 @@
                                             <div class="o_setting_right_pane">
                                                 <label for="module_openeducat_live_assignment" />
                                                 <span class="fa fa-info-circle " title="Openeducat Enterprise Module"/>
-                                                <div class="text-muted">Faculties can create, edit,
+                                                <div class="text-muted">Faculty members can create, edit,
                                                     and assign team or individual assignments during
                                                     live sessions.
                                                 </div>
